@@ -208,3 +208,6 @@ http://localhost:8080/health.
 ## Licence
 
 Voir [LICENSE](./LICENSE).
+
+
+> **Projet gelé le 2026-12-16.** Les GitHub Actions et les correctifs automatiques de Dependabot sont désactivés pendant le jalon zéro ; les alertes de sécurité restent actives et suivies. Rien n'est supprimé ni archivé. Reprise : sur décision du mainteneur en gate review, en rallumant Actions et Dependabot avant toute reprise du développement.
